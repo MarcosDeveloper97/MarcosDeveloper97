@@ -8,11 +8,11 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+# 👨‍💻 Sobre mim
 
-- 🔭 Estudando e desenvolvendo projetos de programação
-- 🌱 Sempre aprendendo novas tecnologias
-- 💡 Focado em desenvolvimento de software
+- 🔭 Atualmente estudando programação
+- 🌱 Aprendendo novas tecnologias todos os dias
+- 💡 Interessado em desenvolvimento de software
 - 🎯 Objetivo: evoluir constantemente como desenvolvedor
 
 ---
@@ -20,7 +20,16 @@
 # 🚀 Tecnologias que eu uso
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,nodejs,js,html,css,git,github,vscode&theme=dark" />
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="60"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="60"/>
+
 </p>
 
 ---
@@ -70,6 +79,10 @@
 # 🌐 Contato
 
 <p align="center">
+
+<a href="https://www.linkedin.com/in/marcos-vinicius-5615353b0">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <a href="https://instagram.com/MVnn.97">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
