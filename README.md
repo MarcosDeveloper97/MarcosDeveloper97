@@ -8,7 +8,7 @@
 
 ---
 
-# 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
 - 🔭 Atualmente estudando programação
 - 🌱 Aprendendo novas tecnologias todos os dias
@@ -17,7 +17,7 @@
 
 ---
 
-# 🚀 Tecnologias que eu uso
+## 🚀 Tecnologias que eu uso
 
 <p align="center">
 
@@ -34,7 +34,7 @@
 
 ---
 
-# 🧠 Conhecimentos
+## 🧠 Conhecimentos
 
 <p align="center">
 
@@ -56,19 +56,19 @@
 
 ---
 
-# 📊 Estatísticas do GitHub
+## 📊 Estatísticas do GitHub
 
 <p align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MarcosDeveloper97&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MarcosDeveloper97&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosDeveloper97&layout=compact&langs_count=7&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosDeveloper97&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🔥 Sequência de contribuições
+## 🔥 Sequência de Contribuições
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=MarcosDeveloper97&theme=tokyonight&hide_border=true"/>
@@ -76,7 +76,7 @@
 
 ---
 
-# 🌐 Contato
+## 🌐 Contato
 
 <p align="center">
 
